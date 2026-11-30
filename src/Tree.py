@@ -2,7 +2,7 @@ from collections import deque
 
 from . import parsing
 from .node import Node
-from .notation import prefix_notation, simple_notation, postfix_notation
+from .notation import prefix_notation, simple_full_notation, postfix_notation
 from .differentiation import differentiation
 
 
@@ -47,8 +47,8 @@ class Tree:
     def postfix_notation(self):
         return postfix_notation(self.root)
 
-    def simple_notation(self):
-        return simple_notation(self.root)
+    def simple_full_notation(self):
+        return simple_full_notation(self.root)
 
     def differentiations(self):
         self.root = differentiation(self.root)
