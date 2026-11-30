@@ -4,6 +4,7 @@ from . import parsing
 from .node import Node
 from .notation import prefix_notation
 from .notation import simple_notation
+from .differentiation import differentiation
 
 
 class Tree:
@@ -46,3 +47,6 @@ class Tree:
 
     def simple_notation(self):
         return simple_notation(self.root)
+
+    def differentiations(self):
+        self.root = differentiation(self.root)
