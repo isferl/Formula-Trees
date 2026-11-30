@@ -10,6 +10,12 @@ def prefix_notation(node: Node):
     return f"{node.operation} {" ".join(prefix_notation(i) for i in node.args)}"
 
 
+def postfix_notation(node: Node):
+    if not (node.args):
+        return f"{node.value}"
+    return f"{" ".join(postfix_notation(i) for i in node.args)} {node.operation}"
+
+
 def simple_notation(node: Node):
     if not (node.args):
         return f"{node.value}"
