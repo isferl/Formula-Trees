@@ -3,7 +3,8 @@ from src import Tree
 INFORMATION = """
 1 -- Вывести вашу формулу в обычной записи
 2 -- Вывести вашу формулу в префиксной записи
-3 -- Найти производную
+3 -- Вывести вашу формулу в постфиксную записи
+4 -- Найти производную
  
 0 -- Выйти из программы
 """
@@ -32,4 +33,6 @@ while flag_while:
     elif int(q) == 2:
         print(tree.prefix_notation())
     elif int(q) == 3:
+        print(tree.postfix_notation())
+    elif int(q) == 4:
         tree.differentiations()
